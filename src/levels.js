@@ -1,14 +1,14 @@
 // Gameplay & level preset constants (preserve exported names)
 export const GAME_CONFIG = {
-  arenaRadius: 380,
-  playerSpeed: 5.8,
+  arenaRadius: 400,
+  playerSpeed: 6.0,
   tickMs: 16,
 };
 
 export const LEVELS = [
-  { id: 1, name: 'Nebula Gate', orbs: 7, orbSpeed: 2.4, spawnRate: 1.2 },
-  { id: 2, name: 'Comet Arc', orbs: 11, orbSpeed: 3.0, spawnRate: 1.4 },
-  { id: 3, name: 'Nova Peak', orbs: 15, orbSpeed: 3.7, spawnRate: 1.65 },
-  { id: 4, name: 'Stellar Drift', orbs: 18, orbSpeed: 4.1, spawnRate: 1.8 },
+  { id: 1, name: 'Nebula Gate', orbs: 7, orbSpeed: 2.5, spawnRate: 1.25 },
+  { id: 2, name: 'Comet Arc', orbs: 11, orbSpeed: 3.1, spawnRate: 1.45 },
+  { id: 3, name: 'Nova Peak', orbs: 15, orbSpeed: 3.8, spawnRate: 1.7 },
+  { id: 4, name: 'Stellar Drift', orbs: 18, orbSpeed: 4.2, spawnRate: 1.85 },
+  { id: 5, name: 'Deep Orbit', orbs: 20, orbSpeed: 4.5, spawnRate: 2.0 },
 ];
-// tuned spawn and radius for better flow
